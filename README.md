@@ -2,7 +2,7 @@
 
 <p align="center">
   Desarrollador web junior · Técnico en SMR · Último año de DAW<br>
-  📍 Madrid, España · 🗣️ Español · Italiano · Inglés (B1 Cambridge)
+  📍 Madrid, España · 🗣️ Español · Inglés (B1 Cambridge)
 </p>
 
 <p align="center">
